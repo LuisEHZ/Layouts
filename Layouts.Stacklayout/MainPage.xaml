@@ -1,0 +1,34 @@
+﻿
+    
+    <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Layouts.Stacklayout.MainPage"
+             Background="Aquamarine"
+             Title="INICIO">
+       
+    <StackLayout
+        Spacing="10"
+        Background="DarkOrange"
+        Orientation="Vertical"
+        Margin="16,24,32,40"
+        Padding="12"
+       >
+        
+        <Label
+            Text="Hola a todos"
+            Background="Honeydew"
+            HorizontalOptions="Center"
+            />
+        <Button Text="UNO"/>
+        <Button Text="Dos"
+                HorizontalOptions="Center"/>
+        <Button Text="Tres"/>
+        <Button Text="Cuatro"
+                HorizontalOptions="Start"/>
+        <Button Text="Cinco"
+                Background="Azure"/>
+        <Button Text="Seis"
+                HorizontalOptions="End"/>
+    </StackLayout>
+
+</ContentPage>
