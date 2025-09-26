@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Layouts.Grid.MainPage"
+             Title="Grid">
+
+
+    <Grid
+        BackgroundColor="Beige"
+        Margin="16"
+        RowSpacing="16"
+        ColumnSpacing="16"
+        >
+
+        <Grid.RowDefinitions >
+            <RowDefinition   Height="200" />
+            <RowDefinition    Height="Auto"/>
+            <RowDefinition    Height="*"/>
+        </Grid.RowDefinitions>
+        
+        <Grid.ColumnDefinitions >
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition   Width="Auto"/>
+            <ColumnDefinition    Width="*"/>
+        </Grid.ColumnDefinitions>
+        
+        <Button
+            Text="uno"
+           Background="Crimson" />
+        
+        <Button
+            
+    Text="DOS"
+   Background="MediumSpringGreen"  Grid.Row="0"  Grid.Column="1"  Grid.RowSpan="2"/>
+        
+        <Button
+    Text="TRES"
+   Background="DarkOrchid" Grid.Row="0" Grid.Column="3" />
+        <Button
+    Text="CUATRO"
+   Background="MediumTurquoise"      Grid.Row="1" Grid.Column="0"/>
+        <Button
+    Text="CINCO"
+   Background="AliceBlue" Grid.Row="1" Grid.Column="2"/>
+        <Button
+    Text="SEIS"
+   Background="Indigo"  Grid.Row="2" Grid.Column="0"/>
+        <Button
+    Text="SIETE"
+   Background="RoyalBlue"    Grid.Row="2" Grid.Column="1"   Grid.ColumnSpan="2"/>
+
+
+
+
+
+
+
+
+    </Grid>
+    
+    
+    
+    
+    
+    
+</ContentPage>
